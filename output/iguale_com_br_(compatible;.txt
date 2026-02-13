@@ -1,0 +1,559 @@
+<!doctype html>
+
+ 
+<html lang="pt-br" data-lang="pt-br" data-lang_id="1">
+    <head>
+
+        <meta charset="utf-8">
+        <title> • Iguale - Comunicação de acessibilidade</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+      <link rel="apple-touch-icon" sizes="57x57" href="/assets/favicon/apple-icon-57x57.png">
+<link rel="apple-touch-icon" sizes="60x60" href="/assets/favicon/apple-icon-60x60.png">
+<link rel="apple-touch-icon" sizes="72x72" href="/assets/favicon/apple-icon-72x72.png">
+<link rel="apple-touch-icon" sizes="76x76" href="/assets/favicon/apple-icon-76x76.png">
+<link rel="apple-touch-icon" sizes="114x114" href="/assets/favicon/apple-icon-114x114.png">
+<link rel="apple-touch-icon" sizes="120x120" href="/assets/favicon/apple-icon-120x120.png">
+<link rel="apple-touch-icon" sizes="144x144" href="/assets/favicon/apple-icon-144x144.png">
+<link rel="apple-touch-icon" sizes="152x152" href="/assets/favicon/apple-icon-152x152.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/favicon/apple-icon-180x180.png">
+<link rel="icon" type="image/png" sizes="192x192"  href="/assets/favicon/android-icon-192x192.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="96x96" href="/assets/favicon/favicon-96x96.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon/favicon-16x16.png">
+<link rel="manifest" href="/assets/favicon/manifest.json">
+<meta name="msapplication-TileColor" content="#ffffff">
+<meta name="msapplication-TileImage" content="/assets/favicon/ms-icon-144x144.png">
+<meta name="theme-color" content="#ffffff">
+        <link href="/assets/css/styles.css" rel="stylesheet" type="text/css" media="all">
+        <link href="/assets/css/custom/pages/home.css" rel="stylesheet" type="text/css" media="all">
+       
+        <!-- [+] js-scripts-->
+        
+    <!-- [+] Google Analitycs 
+
+        <script src="/assets/js/ga.js"></script>
+-->
+    <!-- [-] Google Analitycs -->
+
+	<!-- [+]Jquery -->
+	
+        <script src="/assets/js/jquery/jquery.213.js"></script>
+        <script src="/assets/js/jquery/xdr.js"></script>
+        <script src="/assets/js/jquery/jquery.cookie.js"></script>
+        <script src="/assets/js/jquery/jquery.purl.js"></script>
+		
+    <!-- [-]Jquery -->
+
+    <!-- [+] Jsonata -->
+    <script src="/assets/plugins/jsonata/jsonata.min.js"></script>
+    <!-- [-] Jsonata -->
+
+    <!-- [+] a11y-iguale -->
+    
+        <link rel="stylesheet" href="/id_a11y/assets/css/accessibility.css">
+        <script src="/id_a11y/assets/js/acessivel.js"></script>
+    
+    <!-- [-] a11y-iguale -->
+
+    <!-- [+] rFw -->
+
+        
+        <script src="/assets/js/main.js"></script>
+        <script src="/assets/js/service.routes.js"></script>
+
+    <!-- [+] rFw -->
+
+    
+<link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.css">
+<link rel="stylesheet" type="text/css" href="//cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/accessible-slick-theme.min.css">
+<script type="text/javascript" src="//cdn.jsdelivr.net/npm/@accessible360/accessible-slick@1.0.1/slick/slick.min.js"></script>
+
+
+
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-K6YHHQ8WVL"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-K6YHHQ8WVL');
+</script>        <!-- [-] js-scripts-->
+
+        <!-- [+] rFw page -->
+          <script src="/assets/js/pages/index.js"></script>
+        <!-- [-] rFw page -->
+
+
+        <script type="text/javascript">
+
+        $(document).ready(init);
+
+        function init(){
+
+          var rFwInitializer = new  rFw.initializer();
+              rFwInitializer.appStart();
+
+		      var startPage = new rFw.pageHome.pageScript();
+		      startPage.pageInit();
+    
+        }		 
+
+    </script>
+        
+    </head>
+    <body class="site">
+        
+    <!-- [+] Header -->
+    <!-- [+] Menu Mobile -->
+<header id="mobile-menu" class="mobile-menu-container hide" tabindex="-1">
+
+
+  <div> 
+    <a role="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-mobile" href="#" class="menu-mobile-toggle" >
+      <i class="fas fa-bars"></i> </a>
+    </div>
+
+    <div class="mobile-lang-set">
+    <div class="grid-cell ig-language-set lag-set-mobile-elm">
+              <ul>
+                              <li><a href="https://iguale.com.br/en-us/" target="_self" class="hvr-shutter-in-horizontal" title="iguale.com.br - in english" aria-label="translate and access this site in english">EN</a></li>
+                <li><a href="https://iguale.com.br/es/" target="_self" class="hvr-shutter-in-horizontal" title="iguale.com.br - en español" aria-label="traducir y acceder a este sitio en español">ES</a></li>
+                <li><a href="https://iguale.com.br/pt-br/" target="_self" class=" ig-language-set-active" title="iguale.com.br - em português" aria-label="Traduza e acesse este site em português brasileiro">PT</a></li>
+              </ul>
+            </div>
+    </div>
+
+</header>
+
+
+<nav id="menu-mobile" class="menu-mobile" aria-hidden="true" aria-labelledby="menu-mobile-toggle" role="navigation">
+<ul>
+  <li>MENU</li>
+    <li><a href="/">Início</a></li>
+    <li><a href="/pt-br/quem-somos">Quem Somos</a></li>
+    <li><a href="/pt-br/o-que-fazemos">O que fazemos</a></li>
+    <li><a href="/pt-br/portfolio">Portfólio</a></li>
+    <li><a href="/pt-br/imprensa">Imprensa</a></li>
+    <li><a href="/pt-br/contato">Contato</a></li>
+    
+  <li>
+    <a class="menu-mobile-toggle close-mobile-menu" aria-label="Menu" aria-expanded="false" aria-controls="menu-mobile" href="#">
+    <i class="far fa-times-circle"></i>
+    </a>
+  </li>
+</ul>
+</nav>
+<!-- [-] Menu Mobile -->
+<header id="header" class="header">
+    <div class="container grid grid-gutters grid--center grid-iguale iguale-header-all">
+       <div class="grid-cell header-c1">
+         <div class="header-main-logo">
+         <a href="/pt-br"> 
+            <img src="/assets/images/logo.svg" 
+            title="Logo da Iguale: Sobre um circulo preto, o nome Iguale esta escrito em branco, com letras minúsculas, e tem em verde claro, o ícone representativo do sinal de igual, que são duas barrinhas pararelas horizontais, fazendo o papel do pingo da letra I. Do lado direito do circulo preto, as palavras: Comunicação de Acessibilidade, divididas em duas linhas, escritas em preto." 
+            alt="Logo da Iguale: Sobre um circulo preto, o nome Iguale esta escrito em branco, com letras minúsculas, e tem em verde claro, o ícone representativo do sinal de igual, que são duas barrinhas pararelas horizontais, fazendo o papel do pingo da letra I. Do lado direito do circulo preto, as palavras: Comunicação de Acessibilidade, divididas em duas linhas, escritas em preto." 
+            aria-label="Logo da Iguale: Sobre um circulo preto, o nome Iguale esta escrito em branco, com letras minúsculas, e tem em verde claro, o ícone representativo do sinal de igual, que são duas barrinhas pararelas horizontais, fazendo o papel do pingo da letra I. Do lado direito do circulo preto, as palavras: Comunicação de Acessibilidade, divididas em duas linhas, escritas em preto."> 
+          </a>
+         </div>
+       </div>
+       <div class="grid-cell header-c2"></div>
+       
+       <div class="grid-cell header-c3">
+
+<!-- [+] social container -->
+
+<div class="grid social-container">
+
+
+            <div class="grid-cell ig-language-set desktop-lang-menu">
+              <ul>
+                                <li><a href="https://iguale.com.br/en-us/" target="_self" class="hvr-shutter-in-horizontal"  title="iguale.com.br - in english" aria-label="translate and access this site in english">EN</a></li>
+                <li><a href="https://iguale.com.br/es/" target="_self" class="hvr-shutter-in-horizontal" title="iguale.com.br - en español" aria-label="traducir y acceder a este sitio en español">ES</a></li>
+                <li><a href="https://iguale.com.br/pt-br/" target="_self" class="ig-language-set-active" title="iguale.com.br - em português" aria-label="Traduza e acesse este site em português brasileiro">PT</a></li>
+              </ul>
+            </div>
+
+          </div>
+          <div class="grid-cell slogan-img">
+            <img src="/assets/images/slogan-ptbr.svg" alt="Duas linhas com setas na ponta e com um ângulo de 90 graus cada uma formam uma figura que lembra um quadrado com os cantos superior direito e inferior esquerdo abertos. No centro deste quadrado, o texto, em três linhas: “Acessível desde sempre”." title="Duas linhas com setas na ponta e com um ângulo de 90 graus cada uma formam uma figura que lembra um quadrado com os cantos superior direito e inferior esquerdo abertos. No centro deste quadrado, o texto, em três linhas: “Acessível desde sempre”." aria-label="Duas linhas com setas na ponta e com um ângulo de 90 graus cada uma formam uma figura que lembra um quadrado com os cantos superior direito e inferior esquerdo abertos. No centro deste quadrado, o texto, em três linhas: “Acessível desde sempre”."> 
+            </div>
+
+          </div>
+<!-- [-] social container -->
+
+       </div>
+    </div>
+
+</header>    <!-- [-] Header -->
+
+
+    <!-- [+] main-menu -->
+    <div id="main-menu-container" class="container container-iguale container-main-menu menu-iguale-web">
+    
+    <nav id="main-menu" class="main-menu">
+      <ul id="main-menu-contents">
+   
+        <li> <a href="/pt-br/" target="_self"> Início</a> </li>
+        <li> <a href="/pt-br/quem-somos" target="_self">Quem Somos</a> </li>
+        <li> <a href="/pt-br/o-que-fazemos" target="_self">O que fazemos</a> </li>
+        <li> <a href="/pt-br/portfolio" target="_self">Portfólio</a> </li>
+        <li> <a href="/pt-br/imprensa" target="_self">Imprensa</a> </li>
+        <li> <a href="/pt-br/contato" target="_self">Contato</a> </li>
+        <!--
+        <li> <a href="http://blog.iguale.com.br" target="_self"></a></li>
+        -->
+      </ul>
+    </nav>
+    
+  </div>   
+   <!-- [-] main-menu -->
+
+    <!-- [-] header -->
+
+
+<!-- [+] main -->
+<main id="main" class="site-content">  
+<div class="container">
+
+<!-- [+] section -->
+<section class="sec-first">
+         
+
+          <div class="grid">
+              <div class="sec-half">
+                  <h1>O que é comunicação de acessibilidade?</h1>
+                  <p>É criar, utilizar ou adaptar os meios tecnológicos e assistivos disponíveis para garantir o acesso ao conteúdo dos meios de comunicação e de cultura.</p>
+              </div>
+              <div class="img-home-ilustracao">
+                <img src="/assets/images/home-ilustracao.svg" alt="No centro do organograma desenhado, um bonequinho tem pernas e braços em linhas finas. As mãos, os pés e a cabeça são círculos. Tracinhos ligam ele a cada um dos seis símbolos ao redor: três bonequinhos assistindo um filme na tela do cinema, duas máscaras teatrais, uma triste e outra feliz; uma telão retrátil com um botão “play” ao centro; um smartphone; um microfone; uma tela com o desenho de uma orelha e letreiros abaixo." title="No centro do organograma desenhado, um bonequinho tem pernas e braços em linhas finas. As mãos, os pés e a cabeça são círculos. Tracinhos ligam ele a cada um dos seis símbolos ao redor: três bonequinhos assistindo um filme na tela do cinema, duas máscaras teatrais, uma triste e outra feliz; uma telão retrátil com um botão “play” ao centro; um smartphone; um microfone; uma tela com o desenho de uma orelha e letreiros abaixo." aria-label="No centro do organograma desenhado, um bonequinho tem pernas e braços em linhas finas. As mãos, os pés e a cabeça são círculos. Tracinhos ligam ele a cada um dos seis símbolos ao redor: três bonequinhos assistindo um filme na tela do cinema, duas máscaras teatrais, uma triste e outra feliz; uma telão retrátil com um botão “play” ao centro; um smartphone; um microfone; uma tela com o desenho de uma orelha e letreiros abaixo.">
+              </div>
+          </div>
+
+</section>
+
+<section>
+          <h1>O que fazemos </h1>
+          <div class="video-container">
+              <iframe height="640px" id="reel-video"  src="https://www.youtube.com/embed/ga2k5yypdc0" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          </div>
+
+
+          <div class="grid-iguale-make">
+              
+            <div>
+              <a href="/pt-br/portfolio/audiodescricao">
+                <img width="40px" src="/assets/images/picto-ad.svg" alt="Logo da audiodescrição. Lado a lado, linhas verticais retas formam a letra “A”. À direita, linhas curvas lembram tanto a letra “D” quanto o formato de uma orelha." title="Logo da audiodescrição. Lado a lado, linhas verticais retas formam a letra “A”. À direita, linhas curvas lembram tanto a letra “D” quanto o formato de uma orelha." aria-label="Logo da audiodescrição. Lado a lado, linhas verticais retas formam a letra “A”. À direita, linhas curvas lembram tanto a letra “D” quanto o formato de uma orelha.">
+                <h2>Audiodescrição</h2>
+                <p>O mundo das imagens e dos contextos visuais transformado em palavras, com o máximo de detalhes possível.</p>
+              </a>
+              </div>
+
+              <div>
+                <a href="/pt-br/portfolio/libras">
+                  <img width="40px" src="/assets/images/picto-libras.svg" alt="Logo Libras. Uma mão espalmada para cima e outra para baixo. O polegar da mão direita, que está para baixo, invade a palma da mão esquerda. Dois tracinhos ao lado de cada pulso indicam movimento das mãos." title="Logo Libras. Uma mão espalmada para cima e outra para baixo. O polegar da mão direita, que está para baixo, invade a palma da mão esquerda. Dois tracinhos ao lado de cada pulso indicam movimento das mãos." aria-label="Logo Libras. Uma mão espalmada para cima e outra para baixo. O polegar da mão direita, que está para baixo, invade a palma da mão esquerda. Dois tracinhos ao lado de cada pulso indicam movimento das mãos.">
+                  <h2>Libras</h2>
+                  <p>Língua de modalidade gestual-visual, reconhecida como meio de comunicação e expressão.</p>
+                </a>
+              </div>
+
+              <div>
+              <a href="/pt-br/portfolio/legendas-descritivas">
+                <img width="40px" src="/assets/images/picto-lse.svg" alt="Logo LSE. Na parte superior esquerda de uma tela, as letras: “LSE”.É a sigla para “Legendagem para Surdos e Ensurdecidos”. Na parte inferior da tela, três linhas horizontais, uma abaixo da outra, representam legendas." title="Logo LSE. Na parte superior esquerda de uma tela, as letras: “LSE”.É a sigla para “Legendagem para Surdos e Ensurdecidos”. Na parte inferior da tela, três linhas horizontais, uma abaixo da outra, representam legendas." aria-label="Logo LSE. Na parte superior esquerda de uma tela, as letras: “LSE”.É a sigla para “Legendagem para Surdos e Ensurdecidos”. Na parte inferior da tela, três linhas horizontais, uma abaixo da outra, representam legendas.">
+                <h2>Legendas Descritivas</h2>
+                <p>Todo o universo sonoro contido nas obras audiovisuais, se fazem presente de forma textual.</p>
+              </div>
+              </a>
+              
+          </div>
+
+</section>
+
+<section>
+          <h1>Trabalhos recentes </h1>
+          
+          <div class="aligner grid-portfolio-home">
+              
+          
+          <!--[+] Portfolio Item -->
+          
+              <div class="item-portfolio aligner-item">
+                <a href="/pt-br/portfolio/libras/imperdoavel">
+                  <img width="40px" src="/storage/images/portfolio/imperdoavel.jpg" alt="Imperdoável" title="(pt-br) - Descrição de imagem" aria-label="(pt-br) - Descrição de imagem">
+                  <div class="item-portfolio-desc item-portfolio-desc-home">
+                    <h1>Imperdoável</h1>
+                    <h2>Audiodescrição, LIBRAS e Legendas Descritivas</h2>
+                  </div>
+                  </a>
+              </div>
+
+              
+              <div class="item-portfolio aligner-item">
+                <a href="/pt-br/portfolio/libras/matrix-resurrections">
+                  <img width="40px" src="/storage/images/portfolio/matrix-resurrections.jpg" alt="Matrix Resurrections" title="(pt-br) - Descrição de imagem" aria-label="(pt-br) - Descrição de imagem">
+                  <div class="item-portfolio-desc item-portfolio-desc-home">
+                    <h1>Matrix Resurrections</h1>
+                    <h2>Audiodescrição, LIBRAS e Legendas Descritivas</h2>
+                  </div>
+                  </a>
+              </div>
+
+              
+              <div class="item-portfolio aligner-item">
+                <a href="/pt-br/portfolio/libras/a-viagem-de-pedro">
+                  <img width="40px" src="/storage/images/portfolio/a-viagem-de-pedro.jpg" alt="A Viagem de Pedro" title="(pt-br) - Descrição de imagem" aria-label="(pt-br) - Descrição de imagem">
+                  <div class="item-portfolio-desc item-portfolio-desc-home">
+                    <h1>A Viagem de Pedro</h1>
+                    <h2>Audiodescrição, LIBRAS e Legendas Descritivas</h2>
+                  </div>
+                  </a>
+              </div>
+
+              
+              <div class="item-portfolio aligner-item">
+                <a href="/pt-br/portfolio/libras/king-richard-criando-campeas">
+                  <img width="40px" src="/storage/images/portfolio/king-richard-criando-campeas.jpg" alt="King Richard: Criando Campeãs" title="(pt-br) - Descrição de imagem" aria-label="(pt-br) - Descrição de imagem">
+                  <div class="item-portfolio-desc item-portfolio-desc-home">
+                    <h1>King Richard: Criando Campeãs</h1>
+                    <h2>Audiodescrição, LIBRAS e Legendas Descritivas</h2>
+                  </div>
+                  </a>
+              </div>
+
+              
+              <div class="item-portfolio aligner-item">
+                <a href="/pt-br/portfolio/projetos/exposicao-sopros">
+                  <img width="40px" src="/storage/images/portfolio/exposicao-sopros.jpg" alt="Exposição Sopros" title="(pt-br) - Descrição de imagem" aria-label="(pt-br) - Descrição de imagem">
+                  <div class="item-portfolio-desc item-portfolio-desc-home">
+                    <h1>Exposição Sopros</h1>
+                    <h2>Audiodescrição, LIBRAS, Legendas Descritivas e web app acessível.</h2>
+                  </div>
+                  </a>
+              </div>
+
+              
+              <div class="item-portfolio aligner-item">
+                <a href="/pt-br/portfolio/projetos/exposicao-quarentine">
+                  <img width="40px" src="/storage/images/portfolio/exposicao-quarentine.jpg" alt="Exposição Quarentine" title="(pt-br) - Descrição de imagem" aria-label="(pt-br) - Descrição de imagem">
+                  <div class="item-portfolio-desc item-portfolio-desc-home">
+                    <h1>Exposição Quarentine</h1>
+                    <h2>Audiodescrição, LIBRAS, Legendas Descritivas e web app acessível.</h2>
+                  </div>
+                  </a>
+              </div>
+
+                             <!--[+] Portfolio Item -->
+                
+          </div>
+
+        <div class="section-end-link">
+          <a href="portfolio">Portfólio</a>
+        </div>
+
+</section>
+
+
+<section class="section-imprensa">
+
+          <h1>Imprensa</h1>
+          <p> Somos uma das empresas <strong>pioneiras no mercado</strong> de comunicação de acessibilidade. Veja a presença da Iguale na imprensa quando a pauta acessibilidade.</p>
+
+
+             <!-- [+]Grid home / imprensa -->
+                         <div class="imprensa-viewport">
+
+              <div class="imprensa-viewport-control-1">
+                <a id="control-previous" href="#" role="button">
+                <img width="40px" src="/assets/images/s-esquerda.svg" alt="Próximo Anterior - Categoria: Audiodescrição - Título do Item" title="Item Anterior - Categoria: Audiodescrição - Título do Item" aria-label="Item Anterior - Categoria: Audiodescrição - Título do Item">
+                </a>
+              </div>
+
+              <div id="slider-container-outer">
+                <div id="slider-container" class="slider-container-transition" tabindex="0" aria-label="Um novo conteúdo foi carregado nesta região."></div>
+                </div>
+              <div class="imprensa-viewport-control-2">
+                <a id="control-next" href="#" role="button">
+                <img width="40px" src="/assets/images/s-direita.svg" alt="Próximo Item - Categoria: Audiodescrição - Título do Item" title="Próximo Item - Categoria: Audiodescrição - Título do Item" aria-label="Próximo Item - Categoria: Audiodescrição - Título do Item">
+                </a>
+              </div>
+
+            </div>
+         
+        <!-- [-]Grid home / imprensa -->
+        <div class="section-end-link">
+        <a href="imprensa">Outras matérias</a>
+        </div>
+
+
+
+</section>
+
+
+
+<section>
+          <h1>DNA Iguale</h1>
+          
+          <div class="grid-iguale-dna">
+              
+                <div>
+                <a href="https://igualedigital.com.br" target="_blank" aria-label="Clique e acesse o site da Iguale Digital">
+                  <img width="40px" src="/assets/images/logo-iguale-digital.svg" alt="Logo “Iguale Digital”. A palavra “Iguale” está envolta em um círculo. Do lado de fora, à direita, a palavra “Digital”. Sobre a parte inferior direita deste círculo,há outro menor. Dentro do círculo menor, o símbolo “@” com um sinal de subtração à esquerda e de soma à direita." title="Logo “Iguale Digital”. A palavra “Iguale” está envolta em um círculo. Do lado de fora, à direita, a palavra “Digital”. Sobre a parte inferior direita deste círculo,há outro menor. Dentro do círculo menor, o símbolo “@” com um sinal de subtração à esquerda e de soma à direita." aria-label="Logo “Iguale Digital”. A palavra “Iguale” está envolta em um círculo. Do lado de fora, à direita, a palavra “Digital”. Sobre a parte inferior direita deste círculo,há outro menor. Dentro do círculo menor, o símbolo “@” com um sinal de subtração à esquerda e de soma à direita.">
+                  <p>Soluções em acessibilidade web e digital para sites, plataformas, aplicativos e documentos.</p>
+                </a>
+              
+                <div class="lsm"> <a href="https://igualedigital.com.br" target="_blank">Saiba mais</a></div>
+                </div>
+
+                <div>
+                <a href="https://umpratodos.com.br/" target="_blank" aria-label="Clique e acesse o site da UMPRATODOS">
+                  <img width="40px" src="/assets/images/logo-umpratodos.svg" alt="Logo Um Pra Todos. Desenho de doze pessoas compondo um círculo. São representadas por silhuetas de bonequinhos iguais, lado a lado, de mãos dadas e com as pernas unidas ao centro do círculo. As cabeças são pequenas bolinhas. Abaixo do círculo, o nome “UMPRATODOS”." title="Logo Um Pra Todos. Desenho de doze pessoas compondo um círculo. São representadas por silhuetas de bonequinhos iguais, lado a lado, de mãos dadas e com as pernas unidas ao centro do círculo. As cabeças são pequenas bolinhas. Abaixo do círculo, o nome “UMPRATODOS”." aria-label="Logo Um Pra Todos. Desenho de doze pessoas compondo um círculo. São representadas por silhuetas de bonequinhos iguais, lado a lado, de mãos dadas e com as pernas unidas ao centro do círculo. As cabeças são pequenas bolinhas. Abaixo do círculo, o nome “UMPRATODOS”.">
+                  <p>Criação, adaptação e desenvolvimento de projetos com foco na inclusão comunicacional por meio de Web App com acesso via QR Code.</p>
+                </a>
+                
+                <div class="lsm"> <a href="https://umpratodos.com.br/" target="_blank">Saiba mais</a></div>
+                </div>
+
+                <div>
+                  <a href="https://www.moviereadingbrasil.com.br/" target="_blank" aria-label="Clique e acesse o site do Movie Reading Brasil">
+                    <img width="40px" src="/assets/images/logo-movie-reading-2023.svg" alt="Logo do app Movie Reading. As iniciais e o nome “Movie Reading” estão sobre uma película de filme na horizontal. Nas iniciais, as letras estão unidas por um traço vertical em comum que é a perna direita do “M” e a esquerda do “R”." title="Logo do app Movie Reading. As iniciais e o nome “Movie Reading” estão sobre uma película de filme na horizontal. Nas iniciais, as letras estão unidas por um traço vertical em comum que é a perna direita do “M” e a esquerda do “R”." aria-label="Logo do app Movie Reading. As iniciais e o nome “Movie Reading” estão sobre uma película de filme na horizontal. Nas iniciais, as letras estão unidas por um traço vertical em comum que é a perna direita do “M” e a esquerda do “R”.">
+                    <p>App iOS e Android.<br>O mundo do cinema e do audiovisual com acessibilidade para todos os públicos, em todos os lugares e todas as plataformas.</p>
+                  </a>
+                  <div class="lsm"> <a href="https://www.moviereadingbrasil.com.br/" target="_blank"Saiba mais">Saiba mais</a></div>
+                </div>
+
+                <div>
+                 
+                    <img width="40px" src="/assets/images/logo-iguale-subs.svg" alt="Logo “Iguale Subs”. A palavra “Iguale” está envolta em um círculo. Do lado de fora, à direita, a palavra “Subs”. Sobre a parte inferior direita deste círculo,há outro menor. Dentro do círculo menor, estão duas linhas horizontais e paralelas. A de cima é ligeiramente maior que a de baixo. " title="Logo “Iguale Subs”. A palavra “Iguale” está envolta em um círculo. Do lado de fora, à direita, a palavra “Subs”. Sobre a parte inferior direita deste círculo,há outro menor. Dentro do círculo menor, estão duas linhas horizontais e paralelas. A de cima é ligeiramente maior que a de baixo. " aria-label="Logo “Iguale Subs”. A palavra “Iguale” está envolta em um círculo. Do lado de fora, à direita, a palavra “Subs”. Sobre a parte inferior direita deste círculo,há outro menor. Dentro do círculo menor, estão duas linhas horizontais e paralelas. A de cima é ligeiramente maior que a de baixo. ">
+                    <p>Tradução de idiomas e legendagem para audiovisual.</p>
+                 </div>
+  
+            </div>
+
+</section>
+<!-- [-] section -->
+
+
+</div>
+</main>
+<!-- [-] main -->
+
+<!-- [+] footer -->
+
+
+<footer id="footer" class="footer">
+    <div class="container container-iguale footerGrid ">
+
+    <div class="footerGrid-row footerGrid-iternal prf-footer">
+        <div>
+          <h1>iguale</h1>
+          <ul>
+            <li><a href="/pt-br/quem-somos">Quem Somos</a></li>
+            <li><a href="/pt-br/o-que-fazemos">O que fazemos</a></li>
+            <li><a href="/pt-br/imprensa" >Imprensa</a></li>
+            <li><a href="/pt-br/acessibilidade-do-site" >Acessibilidade do Site</a></li>
+            
+          </ul>  
+
+        </div>
+        
+        <div>
+        <h1>Portfólio</h1>
+          <ul>
+
+                      <li><a href="/pt-br/portfolio/audiodescricao">Audiodescrição</a></li>
+ 
+                       <li><a href="/pt-br/portfolio/libras">Libras</a></li>
+ 
+                       <li><a href="/pt-br/portfolio/legenda-descritiva">Legenda Descritiva</a></li>
+ 
+                       <li><a href="/pt-br/portfolio/projetos">Projetos</a></li>
+ 
+                     </ul> 
+        </div>
+        
+        <div>
+        <h1>Canais Sociais</h1>
+          <ul>
+          <!-- <li><a href="http://blog.iguale.com.br/" target="_blank">blog</a></li> -->
+          <li><a href="https://www.instagram.com/iguale_acessibilidade/" target="_blank">instagram</a></li>
+          <li><a href="https://www.youtube.com/c/IGUALEAcessibilidade/featured" target="_blank">youtube</a></li>
+          <li><a href="https://www.facebook.com/IGUALE.ACESSIBILIDADE/" target="_blank">facebook</a></li>
+          <!-- <li><a href="https://twitter.com/iguale" target="_blank">twitter</a></li> -->
+          </ul> 
+        </div>
+        <div class="footer-picto">
+          <img src="/assets/images/picto-iguale.svg" 
+
+          title="Logo da Iguale: Sobre um circulo branco, o nome Iguale esta escrito em preto, com letras minúsculas, e tem o ícone representativo do sinal de igual, que são duas barrinhas pararelas horizontais, fazendo o papel do pingo da letra I." 
+          alt="Logo da Iguale: Sobre um circulo branco, o nome Iguale esta escrito em preto, com letras minúsculas, e tem o ícone representativo do sinal de igual, que são duas barrinhas pararelas horizontais, fazendo o papel do pingo da letra I." 
+          aria-label="Logo da Iguale: Sobre um circulo branco, o nome Iguale esta escrito em preto, com letras minúsculas, e tem o ícone representativo do sinal de igual, que são duas barrinhas pararelas horizontais, fazendo o papel do pingo da letra I."
+          >
+
+        </div>
+        <div>
+            <h1>Contato</h1>
+            <address>
+              Rua Girassol, 34<br>
+              Conjunto 73/74 - São Paulo<br>
+              +55 11 2592-2957<br>
+              <a href="mailto:iguale@iguale.com.br">iguale@iguale.com.br</a>
+            </address>
+        </div>
+    </div>
+
+    <div class="footerGrid-row">
+
+    <div class="footerGrid-row footerGrid-iternal">
+        <div class="footerGrid-social">
+        <ul>
+            <li><a href="https://www.instagram.com/iguale_acessibilidade/" target="_blank" aria-label="Link externo para o Instagram"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.youtube.com/c/IGUALEAcessibilidade/featured" target="_blank" aria-label="Link externo para o youtube"><i class="fab fa-youtube"></i></a></li>
+            <li><a href="https://www.facebook.com/IGUALE.ACESSIBILIDADE/" target="_blank" aria-label="Link externo para o facebook"><i class="fab fa-facebook-f"></i></a></li>
+            <!-- <li><a href="https://twitter.com/iguale" target="_blank" aria-label="Link externo para o twitter"><i class="fab fa-twitter"></i></a></li> -->
+          </ul> 
+        </div>
+    </div>
+
+    </div>
+    <div class="footerGrid-row footerCredits">
+      <p>2009 - 2024 © Copyright Iguale Comunicação de Acessibilidade · Todos os direitos reservados <br> Design Acessível: Co-Studio Design  |  Programação: Iguale Digital  </p>
+    </div>
+    <div class="footerGrid-row">
+    <div class="footerGrid-social footerGrid-iternal">
+        <ul>
+            <li><img src="/assets/images/badge-total-validator.svg" alt="Logo do software totalValidator" title="Logo do software totalValidator" aria-label="Logo do software totalValidator"> </li>
+            <li><img src="/assets/images/badge-w3c-html.svg" alt="Logo do validator online da W3C para HTML" title="Logo do validator online da W3C para HTML" aria-label="Logo do validator online da W3C para HTML"> </li>
+            <li><img src="/assets/images/badge-w3c-css.svg" alt="Logo do validator online da W3C para CSS" title="Logo do validator online da W3C para CSS" aria-label="Logo do validator online da W3C para CSS"></li>
+           
+          </ul> 
+        </div>
+    </div>
+
+    </div>
+
+    <!-- [+] VLIBRAS -->
+      <div vw class="enabled">
+      <div vw-access-button class="active"></div>
+      <div vw-plugin-wrapper>
+          <div class="vw-plugin-top-wrapper"></div>
+      </div>
+      </div>
+      <script async src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+      <script>
+      new window.VLibras.Widget('https://vlibras.gov.br/app');
+      </script>
+    <!-- [-] VLIBRAS -->
+    
+</footer>
+
+  
+<!-- [-] footer -->
+
+        
+        </div>
+
+
+    </body>
+
+</html>
