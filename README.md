@@ -33,6 +33,27 @@ Fluxo basico:
 2. Escolha o User-Agent da lista.
 3. O HTML retornado sera salvo em `output/`.
 
+## Uso via linha de comando
+
+Exemplos:
+
+```
+python analisar_site.py --domain www.exemplo.com --agent-id 2
+python analisar_site.py --url https://www.exemplo.com/pagina --user-agent "MeuBot/1.0"
+python analisar_site.py --domain www.exemplo.com --scheme http --timeout 20
+python analisar_site.py --list-agents
+```
+
+Opcoes disponiveis:
+
+- `--url`: URL completa com esquema.
+- `--domain`: dominio sem esquema (usa `--scheme`).
+- `--scheme`: `https` ou `http` (padrao: `https`).
+- `--agent-id`: numero do User-Agent predefinido.
+- `--user-agent`: User-Agent customizado (prioridade sobre `--agent-id`).
+- `--timeout`: timeout em segundos (padrao: 10).
+- `--list-agents`: lista os User-Agents disponiveis.
+
 ## Saida gerada
 
 - Os arquivos sao salvos em `output/`.
@@ -48,16 +69,13 @@ output/brasilescola_uol_com_br_(compatible;.txt
 - O script faz requisicao usando HTTPS por padrao.
 - O timeout da requisicao e de 10 segundos.
 - Erros de conexao ou status HTTP sao exibidos no terminal.
+- Ha retry com backoff para erros temporarios (429/5xx).
 
 ## Melhorias sugeridas
 
-- Validar e normalizar o dominio (adicionar esquema quando necessario).
-- Permitir escolher HTTP/HTTPS por parametro.
-- Usar `argparse` para aceitar dominio e User-Agent via linha de comando.
-- Adicionar retry com backoff para falhas temporarias.
 - Salvar metadados (status code, headers, tempo de resposta) em arquivo JSON.
-- Sanitizar o nome do arquivo para evitar caracteres invalidos no Windows.
 - Adicionar testes simples com `pytest` e mock de requests.
+- Permitir baixar e salvar tambem o corpo comprimido (gzip/br) quando aplicavel.
 
 ## Estrutura do projeto
 
